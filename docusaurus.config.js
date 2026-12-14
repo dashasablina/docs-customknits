@@ -20,6 +20,13 @@ const config = {
 
   url: 'https://docs.customknits.ru',
   baseUrl: '/',
+  customFields: {
+    sweaterWidgetOrigin: new URL(
+      process.env.NEXT_PUBLIC_SWEATER_WIDGET_ORIGIN ||
+      process.env.NEXT_PUBLIC_HAT_WIDGET_ORIGIN ||
+      'https://app.customknits.ru',
+    ).origin,
+  },
 
   organizationName: 'dashasablina',
   projectName: 'customknits-docs',
@@ -115,6 +122,20 @@ const config = {
           position: 'left',
           label: 'Документация',
         },
+        {
+          href: 'https://www.customknits.ru/about',
+          label: 'О проекте',
+          position: 'left',
+        },
+        {
+          href: 'https://app.customknits.ru',
+          label: 'Перейти в редактор',
+          position: 'right',
+          className: 'navbar-editor-link',
+          // Match the named editor tab used by example links on the main site.
+          target: 'customknits-editor',
+          rel: '',
+        },
         ...(process.env.NODE_ENV !== 'production'
           ? [
               {
@@ -136,6 +157,8 @@ const config = {
             {
               label: 'CustomKnits',
               href: 'https://app.customknits.ru',
+              target: 'customknits-editor',
+              rel: '',
             },
           ],
         },

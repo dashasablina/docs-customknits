@@ -31,6 +31,7 @@ const sidebars = {
       link: {type: 'doc', id: 'concepts/knitting-concept'},
       items: [
         {type: 'doc', id: 'knitting-work/draw-swatch-or-chart'},
+        {type: 'doc', id: 'knitting-work/select-stitches'},
         {
           type: 'category',
           label: 'Узоры',

@@ -44,6 +44,16 @@
   font-weight: 600;
 }
 
+.navbar-editor-link {
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.navbar-editor-link:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
 /* Компактное меню слева */
 .menu__link {
   font-size: 0.9rem;
